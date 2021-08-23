@@ -1,5 +1,5 @@
 zigbee网站访问
-> [了解更多详情](https://yzg011.github.io/zigbee/c)
+> [了解更多详情](https://yzg011.github.io/zigbee/)
 
 1. 支持zigbee2mqtt
 2. 支持ZHA
