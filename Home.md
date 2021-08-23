@@ -1,5 +1,5 @@
 zigbee网站访问
-> [Get more](https://yzg011.github.io/zigbee/)
+> [Get more](https://z2m.wiki)
 
 1. support zigbee2mqtt
 2. support ZHA
