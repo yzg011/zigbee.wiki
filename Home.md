@@ -1,6 +1,8 @@
 zigbee网站访问
 https://yzg011.github.io/zigbee/
-支持zigbee2mqtt
-支持ZHA
-支持tasmota2zigbee
-支持wifi
+1. 支持zigbee2mqtt
+2. 支持ZHA
+3. 支持tasmota2zigbee
+4. 支持wifi
+5. 支持zigbee2mqtt
+
